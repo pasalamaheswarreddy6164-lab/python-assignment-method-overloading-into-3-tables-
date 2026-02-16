@@ -1,0 +1,6 @@
+member_id,claim_id,claim_amount,service_date,payer_name
+1,1001,1200,2025-01-01,anthem
+2,1002,2500,2025-01-02,anthem
+3,1003,1800,2025-01-03,anthem
+4,1004,3200,2025-01-04,anthem
+5,1005,2100,2025-01-05,anthem

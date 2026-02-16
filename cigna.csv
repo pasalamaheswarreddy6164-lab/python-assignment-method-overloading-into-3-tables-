@@ -1,0 +1,6 @@
+member_id,claim_id,claim_amount,service_date,payer_name
+101,2001,1500,2025-02-01,cigna
+102,2002,2750,2025-02-02,cigna
+103,2003,1900,2025-02-03,cigna
+104,2004,3200,2025-02-04,cigna
+105,2005,2100,2025-02-05,cigna
